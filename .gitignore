@@ -1,0 +1,19 @@
+# Copyrighted / license-restricted source material — do NOT publish
+Sources/
+data/
+
+# Derived data (regenerable by running the scripts)
+*.parquet
+*.xlsx
+
+# Local tooling / editor
+.claude/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
