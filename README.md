@@ -1,6 +1,6 @@
 # Beyond the Status Quo — Replication
 
-A laptop-scale replication of the core finding of **Anarkulova, Cederburg & O'Doherty,
+A small scale replication of the core finding of **Anarkulova, Cederburg & O'Doherty,
 "Beyond the Status Quo: A Critical Assessment of Lifecycle Investment Advice"**
 ([SSRN 4590406](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4590406)), using
 free public data instead of the paper's commercial 39-country monthly panel.
