@@ -34,8 +34,7 @@ region at ~75–80% international, bracketing the paper's 67%.
 ## Data
 
 Uses the free [Jordà-Schularick-Taylor Macrohistory Database, Release 6](https://www.macrohistory.net/database/)
-(18 advanced economies, 1870–2020, annual). **The data is not redistributed here** (license
-terms). Download it yourself:
+(18 advanced economies, 1870–2020, annual). Download it yourself here:
 
 ```bash
 mkdir -p data
